@@ -106,7 +106,7 @@ Add to `.vscode/mcp.json`:
 
 - **Execute an action.** The server can only propose. A person approves or rejects in the app.
 - **Reach beyond you.** A key is tied to you and one workspace, and you only see what you already have access to. Leave the workspace and the key stops working on the next request.
-- **Mark up your tokens.** Model calls use the AI credits included with your plan at no markup, or your own AI key (Gemini, OpenAI or Anthropic).
+- **Mark up your tokens.** Model calls use the AI credits included with your plan, priced at the AI provider's list price, or your own AI key (Gemini, OpenAI or Anthropic).
 
 ## Example prompts
 
