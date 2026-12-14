@@ -21,7 +21,7 @@ This repo documents the **hosted remote MCP server**, so Claude, Cursor, VS Code
 
 ## Get an API key
 
-1. Sign in at https://enhanciar.in (paid plans: $35 per person a month, or $315 per person a year paid once; Enterprise custom; you bring your own AI key).
+1. Sign in at https://enhanciar.in (paid plans: $35 per person a month, or $315 per person a year paid once; Enterprise custom; AI included, or bring your own AI key).
 2. Open **Settings → API keys** and create a key. It starts with `dh_`.
 3. **Settings → Connections** also has copy-paste snippets for each client with your key filled in.
 
@@ -106,7 +106,7 @@ Add to `.vscode/mcp.json`:
 
 - **Execute an action.** The server can only propose. A person approves or rejects in the app.
 - **Reach beyond you.** A key is tied to you and one workspace, and you only see what you already have access to. Leave the workspace and the key stops working on the next request.
-- **Mark up your tokens.** Model calls run on your own AI key (Gemini, OpenAI or Anthropic).
+- **Mark up your tokens.** Model calls use the AI credits included with your plan at no markup, or your own AI key (Gemini, OpenAI or Anthropic).
 
 ## Example prompts
 
