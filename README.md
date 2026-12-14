@@ -122,7 +122,7 @@ Add to `.vscode/mcp.json`:
 
 ## Support
 
-support@enhanciar.in
+support@enhanciar.in (help), hello@enhanciar.in (anything else)
 
 ## License
 
