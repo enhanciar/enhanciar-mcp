@@ -1,4 +1,6 @@
 # Enhanciar MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-enhanciar-enhanciar-mcp-a4620cdc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-enhanciar-enhanciar-mcp-a4620cdc)
+
 
 **Ask it anything. Hand it the follow-up.**
 
